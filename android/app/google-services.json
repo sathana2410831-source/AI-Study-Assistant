@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053449595855",
+    "project_id": "ai-study-assistant-85e49",
+    "storage_bucket": "ai-study-assistant-85e49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053449595855:android:10fa82d7242e79a4cf00ba",
+        "android_client_info": {
+          "package_name": "com.example.ai_study_assistant_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqLhb5pdV9i5A63iGZEk6hRZs_mqkS_78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
